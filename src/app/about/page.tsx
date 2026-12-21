@@ -10,7 +10,7 @@ import {
   CheckCircle2,
   FileText,
   ScanSearch,
-  GraduationCap,
+  ShieldCheck,
 } from "lucide-react";
 import { MethodologyDiagram } from "@/components/MethodologyDiagram";
 
@@ -68,16 +68,16 @@ export default function AboutPage() {
         className="text-center max-w-3xl mx-auto"
       >
         <div className="inline-flex items-center gap-2 rounded-full border border-cyan-400/30 bg-cyan-500/10 px-3.5 py-1 text-xs font-semibold text-cyan-300">
-          <GraduationCap className="h-3.5 w-3.5" />
-          Academic Project Overview
+          <ShieldCheck className="h-3.5 w-3.5" />
+          Project Overview
         </div>
         <h1 className="mt-4 text-3xl sm:text-5xl font-extrabold tracking-tight text-white">
           About Web<span className="text-cyan-400">Guard</span>
         </h1>
         <p className="mt-3 text-sm sm:text-base text-slate-400 leading-relaxed">
-          AI-Powered Website Permission and Privacy Awareness System — developed at
-          Bapuji Institute of Engineering and Technology, Department of Computer
-          Science and Engineering.
+          AI-Powered Website Permission and Privacy Awareness System — helping
+          users understand website permissions, security headers, and privacy
+          risks in plain language.
         </p>
       </motion.div>
 
